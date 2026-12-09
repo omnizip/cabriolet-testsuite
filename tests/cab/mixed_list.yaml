@@ -1,0 +1,17 @@
+---
+- id: cab.mixed.list.0001
+  format: cab
+  fixture: mixed.cab
+  fixture_sha256: 0ce0b55fe705b744d41bb361170c0467db30da0c7f9bdd386d5dade71a78e171
+  operation: list
+  expect:
+    entries:
+    - path: mszip.txt
+      path_sha256: 6cab96bbdbfc5cd6f3ce58d097d042210174bd286819b4af0b2bc75224b8bc03
+      size: 57
+    - path: lzx.txt
+      path_sha256: 0ac0a5ab1341e4714eba8ec469256654e8a048d9fab0504a16141b5c887ed2f4
+      size: 187
+    - path: qtm.txt
+      path_sha256: eec952c4b4b0429d2eff1526b585b2577c125eb28af720ecaacb912ed75c1332
+      size: 59

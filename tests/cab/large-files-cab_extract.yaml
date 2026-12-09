@@ -1,0 +1,12 @@
+---
+- id: cab.large-files-cab.extract.0001
+  format: cab
+  fixture: large-files-cab.cab
+  fixture_sha256: 7137966abdffca1c3cfcf4119bc5a6d2f91f2e546e98f3a2ee013f9aa33b93df
+  operation: extract
+  expect:
+    files:
+    - path: large-files.cab
+      path_sha256: ca7dde8e9b5eed1bab1b68b6445ee84605026c61bb705bb11d1c94abbd95c7b3
+      size: 14689228
+      sha256: 30e0e3f37c7bdd389b5d1c73d08b2e2b422c50b5c32362e9995504e7c80cb1c1

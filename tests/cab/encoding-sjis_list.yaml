@@ -1,0 +1,32 @@
+---
+- id: cab.encoding-sjis.list.0001
+  format: cab
+  fixture: encoding-sjis.cab
+  fixture_sha256: 404dbbf9f3a0ad8e9824ab9a3fc7638d53c32dfda87c923416c7fe89476b4cff
+  operation: list
+  expect:
+    entries:
+    - path: !binary |-
+        iY6C4JbYgqmC55eOgr+C6Q==
+      path_sha256: 0ae5aeae504c3b60b020f6bea6c6f2a3209d5e9d23e73e0b595963d6f4ef7576
+      size: 0
+    - path: !binary |-
+        jNWMioLJk/yC54K4gvGCzozVjnGC8JO+grg=
+      path_sha256: c638c7ce1e2e1a1cf31ce27664cb586960d1ce3420b5bf26b79f4a88ddd814ca
+      size: 0
+    - path: !binary |-
+        grGCzJWDgsmCtYLEgrGCzI5xgqCC6A==
+      path_sha256: d8082a7bc1d3afa899c95023e1cde1d32d1c0ad96e1ab8cce763bfdbaf65cc33
+      size: 0
+    - path: !binary |-
+        oaKjpKWmp6ipqqusra6vsLGys7S1tre4ubq7vL2+v8DBwsPExcbHyMnKy8zNzs/Q0dLT1NXW19jZ2tvc3Q==
+      path_sha256: 5de6e1b5a53cb0e00fcdb28addec4da2fefe279f36fa44dc4ea4f572c514abdd
+      size: 0
+    - path: !binary |-
+        gqCCooKkgqaCqIKpgquCrYKvgrGCtIK1greCuYK7gr2Cv4LCgsSCxoLIgsmCyoLLgsyCzYLQgtOC1oLZgtyC3YLegt+C4ILiguSC5oLnguiC6YLqguuC7YLwgvE=
+      path_sha256: c9a97f25689f1fe3f549855f09184f5d55fd753c0e8708e02b8720c925614846
+      size: 0
+    - path: !binary |-
+        g0GDQ4NFg0eDSYNKg0yDToNQg1KDVINWg1iDWoNcg16DYINjg2WDZ4Npg2qDa4Nsg22DboNxg3SDd4N6g32DfoOAg4GDgoOEg4aDiIOJg4qDi4OMg42Dj4OSg5M=
+      path_sha256: fafedecbe24abb3843f5be7f8bb20e4b423cf9468c2fac77dc2cdc2e8a522ecd
+      size: 0

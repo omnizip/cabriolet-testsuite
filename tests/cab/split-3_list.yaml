@@ -1,0 +1,11 @@
+---
+- id: cab.split-3.list.0001
+  format: cab
+  fixture: split-3.cab
+  fixture_sha256: 567fff7f7029129643072f62b9ef1256dbfd1e45f8707936cd30f8b735571a71
+  operation: list
+  expect:
+    entries:
+    - path: medium2.bin
+      path_sha256: 66ae432420f70270948caff83c0fc17395041b7a2d1b097e41cd9cffff844a9d
+      size: 50000

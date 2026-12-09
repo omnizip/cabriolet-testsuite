@@ -1,0 +1,17 @@
+---
+- id: cab.split-2.list.0001
+  format: cab
+  fixture: split-2.cab
+  fixture_sha256: e364408c0549b8845d929e1d5b85cd8ae53dc7216382fd935f8adad9a1e5f55f
+  operation: list
+  expect:
+    entries:
+    - path: small2.bin
+      path_sha256: 0dc077fd52af3fe5e3779ad5149670c3d1e7f5c97f8ba390584a60785c9e8183
+      size: 8000
+    - path: medium1.bin
+      path_sha256: 79d21e529fa734360d2659eb1744c0fd6261f19ef6d4d416175d389308f923af
+      size: 40000
+    - path: medium2.bin
+      path_sha256: 66ae432420f70270948caff83c0fc17395041b7a2d1b097e41cd9cffff844a9d
+      size: 50000

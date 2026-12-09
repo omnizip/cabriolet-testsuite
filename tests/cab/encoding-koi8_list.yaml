@@ -1,0 +1,20 @@
+---
+- id: cab.encoding-koi8.list.0001
+  format: cab
+  fixture: encoding-koi8.cab
+  fixture_sha256: 70c24433688db02d58c0059e13d14e7c395401f345ac08175982ca0152931341
+  operation: list
+  expect:
+    entries:
+    - path: !binary |-
+        +sTSwdfT1NfVytTFLCDc1M8gy8HOwcwgz8Igwc7JzcU/
+      path_sha256: 9ac121d418ab8365b4d51b5239c9765c512e62b24f012ff1587744b1be5af5f3
+      size: 0
+    - path: !binary |-
+        5MEu
+      path_sha256: a9d54cb7d36bd4e5b2f60f7dd4f79ec4523c578d37614914ad58220a8529bafa
+      size: 0
+    - path: !binary |-
+        68HLIM3OxSDQ0s/QwdTeydTYIEtERTIg0M/EIEZyZWVCU0Q/
+      path_sha256: a658cee499800eb024bff7ab54c16b8b0a446d9d74981aba7d87b40a5c4b5c75
+      size: 0

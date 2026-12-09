@@ -1,0 +1,20 @@
+---
+- id: cab.mixed.extract.0001
+  format: cab
+  fixture: mixed.cab
+  fixture_sha256: 0ce0b55fe705b744d41bb361170c0467db30da0c7f9bdd386d5dade71a78e171
+  operation: extract
+  expect:
+    files:
+    - path: lzx.txt
+      path_sha256: 0ac0a5ab1341e4714eba8ec469256654e8a048d9fab0504a16141b5c887ed2f4
+      size: 187
+      sha256: e978598104671296857e0543f4280f4d4e0506dd3cad5162e9f2a4f604fafc78
+    - path: mszip.txt
+      path_sha256: 6cab96bbdbfc5cd6f3ce58d097d042210174bd286819b4af0b2bc75224b8bc03
+      size: 57
+      sha256: 6a2d9536b995c42a9b9daa2c2eaabf9a1e13e594669a420f8d3e66150af33cff
+    - path: qtm.txt
+      path_sha256: eec952c4b4b0429d2eff1526b585b2577c125eb28af720ecaacb912ed75c1332
+      size: 59
+      sha256: bdcfdaf09e54d61f950b165b201d4ad5f5acfdecff1fc5641e382aa382c74b45

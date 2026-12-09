@@ -1,0 +1,34 @@
+type: seq
+matching: all
+sequence:
+  - type: map
+    mapping:
+      id:
+        type: str
+        required: true
+      format:
+        type: str
+        required: true
+        enum: [cab]
+      fixture:
+        type: str
+        required: true
+      fixture_sha256:
+        type: str
+        required: true
+        pattern: "[0-9a-f]{64}"
+      operation:
+        type: str
+        required: true
+        enum: [list, extract]
+      expect:
+        type: map
+        required: true
+        mapping:
+          entries:
+            type: seq
+          files:
+            type: seq
+          error:
+            type: str
+            enum: [invalid_signature, unsupported_method, corrupt_data, checksum_mismatch, io_error]

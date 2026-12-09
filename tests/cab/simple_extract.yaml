@@ -1,0 +1,16 @@
+---
+- id: cab.simple.extract.0001
+  format: cab
+  fixture: simple.cab
+  fixture_sha256: 590791307b407a6ec6d885542952b7eb6575defde68e06d25bac4f41a9b634fd
+  operation: extract
+  expect:
+    files:
+    - path: hello.c
+      path_sha256: 0bbfa6c3bc234a70aae1e4474360ed4626f836d872b1b36b32ce20efbd801383
+      size: 77
+      sha256: 64df1b1e403b6636236bde07ead5039c8a74f91dd3c27d5d6249b46c9e62131d
+    - path: welcome.c
+      path_sha256: 989d07e59da0603381ef25548896023c037cea73615255f87b44368159992217
+      size: 74
+      sha256: 5b4e00033bbbd82cbec442f906cff18790cb043783cf7ea1bd25067ec954a562

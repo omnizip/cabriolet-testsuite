@@ -1,0 +1,323 @@
+---
+- id: cab.utf8-stresstest.list.0001
+  format: cab
+  fixture: utf8-stresstest.cab
+  fixture_sha256: 73c6bd0ff6fabf2d702a48ad286cb642aad14e8807384e0f9de72601c84eae20
+  operation: list
+  expect:
+    entries:
+    - path: !binary |-
+        zrrhvbnPg868zrU=
+      path_sha256: 548b82a0de50f7d16d54754ed4df1c98c4d80820d85cfa7f90c31966fba9dccd
+      size: 0
+    - path: !binary |-
+        woA=
+      path_sha256: ea0add9a514e94de9abd0ba721eed15b15aa0b3a0f09ebee5e54a9dfae943153
+      size: 0
+    - path: !binary |-
+        4KCA
+      path_sha256: a36ae1af6063cc9281d4010e979a1e3fd3d9ee3e804b7093d2b00f6ee6388bec
+      size: 0
+    - path: !binary |-
+        8JCAgA==
+      path_sha256: 31237b174ba6047a15db0d343ad9550da611b7b7bce867a23522f81a05df3eda
+      size: 0
+    - path: !binary |-
+        +IiAgIA=
+      path_sha256: c0569cef7287222a791fb74755cfbf405ff326d1e46bb79353d501e64135314d
+      size: 0
+    - path: !binary |-
+        /ISAgICA
+      path_sha256: bb6638bd07358673ea86040a635142cb3be0dc2f0407f1da5ff47e666c3383de
+      size: 0
+    - path: "\x7F"
+      path_sha256: 620bfdaa346b088fb49998d92f19a7eaf6bfc2fb0aee015753966da1028cb731
+      size: 0
+    - path: !binary |-
+        378=
+      path_sha256: c57c6175c9087b0c1f7f849c840c8d1ab5b0c32163ffac03fb9f1913f222516d
+      size: 0
+    - path: !binary |-
+        77+/
+      path_sha256: 2c34e62119d9c5fc3aa11640bd7945d6bf309acc6e99d8054f54ae5110e343f6
+      size: 0
+    - path: !binary |-
+        97+/vw==
+      path_sha256: 3184db4663d17ab6a1d5eee7f6655a20944677a397a44f36748e1bba859b8090
+      size: 0
+    - path: !binary |-
+        +7+/v78=
+      path_sha256: '0349a35dcfcb38a8d67a0dfcc1c04c47058d8a2d3dd03fbb388f08e1b98935d3'
+      size: 0
+    - path: !binary |-
+        /b+/v7+/
+      path_sha256: 93103b15ec4afe9da19470ff0a38ff9139b137ec3f8ab9bdbc25bbae13b91c29
+      size: 0
+    - path: !binary |-
+        7Z+/
+      path_sha256: 4ebbb7b74dcc9b0b81efbbcf4991f2c57244312fc919377648906b6ea93f7c81
+      size: 0
+    - path: !binary |-
+        7oCA
+      path_sha256: d3bff2f46df9d97c71c9e1e2b066cfaa50b64c37ac41e9e2ec77bf49ccc79a8b
+      size: 0
+    - path: !binary |-
+        77+9
+      path_sha256: 83d544ccc223c057d2bf80d3f2a32982c32c3c0db8e2674820da5064783fb097
+      size: 0
+    - path: !binary |-
+        9I+/vw==
+      path_sha256: 708b8add9f6b5b556a07b72973b10ff9a3ec30e002034ef24aa076fab4b40e50
+      size: 0
+    - path: !binary |-
+        9JCAgA==
+      path_sha256: fb16995ef3b5d7c2c81b153f945979f1db35ebc62b17616cdc896f8e7836d371
+      size: 0
+    - path: !binary |-
+        gA==
+      path_sha256: 76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71
+      size: 0
+    - path: !binary |-
+        vw==
+      path_sha256: b12dc850a3b0a3b79fc2255e175241ce20489fe45df93ff35c42c6c348df4fbf
+      size: 0
+    - path: !binary |-
+        gL8=
+      path_sha256: 61a880ef11d872e988b3a98595ef2efed9e040e304fbc43381a54e20a9970328
+      size: 0
+    - path: !binary |-
+        gL+A
+      path_sha256: de81074b35d361e483100281e33a352aa4b6cdbedab2fa35cf94704acbeec803
+      size: 0
+    - path: !binary |-
+        gL+Avw==
+      path_sha256: 5225f1da5b49c3b2d3d0d9fcd68e265bcdc15a67b95e8825b59c86442e3168d8
+      size: 0
+    - path: !binary |-
+        gL+Av4A=
+      path_sha256: 47ff7b1ff1e3bb8aca997cd6018a744b8f4303c736b7e1d08843b9d2abd0700d
+      size: 0
+    - path: !binary |-
+        gL+Av4C/
+      path_sha256: 7dfd94306a8485d98146c162f14cd32aedafd4b6b3c256af1f7600ecdfd81435
+      size: 0
+    - path: !binary |-
+        gL+Av4C/gA==
+      path_sha256: d5cc06814ff30fd385886573bf19314bd0d9af0b7ce517d8a4eb21bfb47e7fa3
+      size: 0
+    - path: !binary |-
+        gIGCg4SFhoeIiYqLjI2Oj5CRkpOUlZaXmJmam5ydnp+goaKjpKWmp6ipqqusra6v
+      path_sha256: 8297f2c0e3fd9ace90b65605eb90cbaf619220105efa562c9daf309556c34181
+      size: 0
+    - path: !binary |-
+        wCDBIMIgwyDEIMUgxiDHIMggySDKIMsgzCDNIM4gzw==
+      path_sha256: 570c5cba06e54caadffa85c2629b07d1328b0dc3b759f743f0df7b3b134f5b49
+      size: 0
+    - path: !binary |-
+        4CDhIOIg4yDkIOUg5iDnIOgg6SDqIOsg7CDtIO4g7yA=
+      path_sha256: cf1abdc1ff04d319eea616015424d8babc1d3dd023d172814dcf293f01a9414a
+      size: 0
+    - path: !binary |-
+        8CDxIPIg8yD0IPUg9iD3IA==
+      path_sha256: 4af357efb3c0e1307eff2f8087ad8bb42c9574cd078d98fe62995eea0767c61c
+      size: 0
+    - path: !binary |-
+        +CD5IPog+yA=
+      path_sha256: d2f9fc5132e369e3427ec72505b6703b36f421ae58db74ae5999ddfa9d6825fe
+      size: 0
+    - path: !binary |-
+        /CD9IA==
+      path_sha256: 824f8ca6053b054cf0572cf4e0c27d33d2712b656a8c0d29959f86f5637df19b
+      size: 0
+    - path: !binary |-
+        wA==
+      path_sha256: e4ff5e7d7a7f08e9800a3e25cb774533cb20040df30b6ba10f956f9acd0eb3f7
+      size: 0
+    - path: !binary |-
+        4IA=
+      path_sha256: '092db27ed305e67862b3ee6c824c314aaf286274ecfe6efe9bdad177be01437c'
+      size: 0
+    - path: !binary |-
+        8ICA
+      path_sha256: 501e0a48078621f18f28d13aae5e6a0b2fce81eeb1428ac1aebee9a6aa240dc9
+      size: 0
+    - path: !binary |-
+        +ICAgA==
+      path_sha256: e1986330355cb6c25d57f17bcf5113c4561b44a7d8237c86bb256699e73a874c
+      size: 0
+    - path: !binary |-
+        /ICAgIA=
+      path_sha256: bb4156be236d9def8dee05416edcbf26f8cd489ec2fb735aab2505b5067e55ff
+      size: 0
+    - path: !binary |-
+        3w==
+      path_sha256: 2ea970ff63aec5d7a014ca6447ec743d3ba37450b85ebdcbb582b089b0194fa2
+      size: 0
+    - path: !binary |-
+        778=
+      path_sha256: ebe83c43f933931ddd73dfab1cfc6c060424aaf63adddaecebeb0808f70b9552
+      size: 0
+    - path: !binary |-
+        97+/
+      path_sha256: 75274b0d17848a52356ff2f4bb2d03326d45cffb625dfc595e656314762e89ce
+      size: 0
+    - path: !binary |-
+        +7+/vw==
+      path_sha256: 74b6ac0493c3d3c94beb0a135ccfcb467c681021afcaf9a44944e93eec5a6aa4
+      size: 0
+    - path: !binary |-
+        /b+/v78=
+      path_sha256: 1fe306aba2310bbf845bf684f7251d9d1eac23dbe2aa32f47c61355a6b8c610f
+      size: 0
+    - path: !binary |-
+        wOCA8ICA+ICAgPyAgICA3++/97+/+7+/v/2/v7+/
+      path_sha256: 15464492caece2a3dcf54cac5716b146eee6486597effe8f690d37a4e3587ae0
+      size: 0
+    - path: !binary |-
+        /g==
+      path_sha256: aa687b58b0e73e2e383f8c500d75b591e188efe0168b3ffbcd3771caaa6dd4c7
+      size: 0
+    - path: !binary |-
+        /w==
+      path_sha256: a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89
+      size: 0
+    - path: !binary |-
+        /v7//w==
+      path_sha256: f4e47da8565a9fdcdd802e9c9c8efdc4b9b3c684947cae4630fd2fdf716242de
+      size: 0
+    - path: !binary |-
+        wK8=
+      path_sha256: caf573f0daa6960ecb26f8eddbc4e2059277ad5afc6f72ffd59a0ecead602a22
+      size: 0
+    - path: !binary |-
+        4ICv
+      path_sha256: c1c020b08264a9ef66fde0912fb69314dbb8bb166276d9eb16b36e28596880da
+      size: 0
+    - path: !binary |-
+        8ICArw==
+      path_sha256: ae301af0c63dbf63a26c35c08c9d6224f7babf9173fbd78922635977e5630976
+      size: 0
+    - path: !binary |-
+        +ICAgK8=
+      path_sha256: 4581a3dad730ded30d7dd0cbee964f696caf1bcb1d78a548d73c1be8ee33dff3
+      size: 0
+    - path: !binary |-
+        /ICAgICv
+      path_sha256: 8f72a1bd3bc8464bd40e4165df1b30db9d09c95190064ea3d922d654e14ed3d7
+      size: 0
+    - path: !binary |-
+        wb8=
+      path_sha256: 898fc3ed9f9433c550e66132b697b96b4cf52cead6d48f48f42d1383471d057f
+      size: 0
+    - path: !binary |-
+        4J+/
+      path_sha256: 541a10600268d6b1a0262f63c782253b5b363c8d2825267220f6bca28769ebbf
+      size: 0
+    - path: !binary |-
+        8I+/vw==
+      path_sha256: ce25a90616f1650244d0b25f6b6c112120401fd9e51e9faed53e06dad5a2823d
+      size: 0
+    - path: !binary |-
+        +Ie/v78=
+      path_sha256: a215e0fdf571e0cc42a407ab32cbded288974d1723275137a18ad8367e55805d
+      size: 0
+    - path: !binary |-
+        /IO/v7+/
+      path_sha256: 120c7472a07ec175168289631494576922c3639ea31ff6aae8b5b30d7bf56957
+      size: 0
+    - path: !binary |-
+        wIA=
+      path_sha256: 4df51a863599ce9b7e9cac29d2144a68d0509897aa26626ded17edb0c761bd52
+      size: 0
+    - path: !binary |-
+        4ICA
+      path_sha256: 81cb6f2a8be07e0bc603e036ab7fcda6225b5f50189622832fc1b483eb69e449
+      size: 0
+    - path: !binary |-
+        8ICAgA==
+      path_sha256: ca3dff22a77ac0c606b7a246bc34931f4ae81fb15f71bd51a463847d3e3482c4
+      size: 0
+    - path: !binary |-
+        +ICAgIA=
+      path_sha256: 314826d5795e180f6413bc6923ca07c1e52f2d975e0f70da020fc430c7e10722
+      size: 0
+    - path: !binary |-
+        /ICAgICA
+      path_sha256: e2e29cae27a9f0d1827023f15548d6662bc6a84b523ccbfd5d704d328750e940
+      size: 0
+    - path: !binary |-
+        7aCA
+      path_sha256: 91a681b998555fb475479817b126c94e57e52011fa1842c5d188795a4a05226b
+      size: 0
+    - path: !binary |-
+        7a2/
+      path_sha256: dad957f6ae6109ad1199d1b0f97ff0110ac0c0c80eee11276ec90e31410032a0
+      size: 0
+    - path: !binary |-
+        7a6A
+      path_sha256: 1ff72751240d9de6c932751ed476146400ecf7ed430050b55c6f0fbd313cbb25
+      size: 0
+    - path: !binary |-
+        7a+/
+      path_sha256: 70f1c475547e3777508553b3a0cbd79f860c999c0851c0cc6ec7b9d3f3f4c40f
+      size: 0
+    - path: !binary |-
+        7bCA
+      path_sha256: b2d612a08bec1f41120ebd961f62ef19678375b5788c70d3f8f4c02e345ed412
+      size: 0
+    - path: !binary |-
+        7b6A
+      path_sha256: 9185b35d1a7022831c3afcf233fce66e1a016150a282755d8b4d1d6a7136ead0
+      size: 0
+    - path: !binary |-
+        7b+/
+      path_sha256: 8a8821b226fa468b6fadc951dad490315bf41b4761d6f3f56917f1d0e50d4dae
+      size: 0
+    - path: !binary |-
+        7aCA7bCA
+      path_sha256: b67d2ab17d9e4a31bfb0c9e3bf5acbbce5f3df109c4afde0c3fef9c16f712b37
+      size: 0
+    - path: !binary |-
+        7aCA7b+/
+      path_sha256: d4163c079e3ba446ba35a89ad321f2a294340eff07a1e032b3da37ffbba35521
+      size: 0
+    - path: !binary |-
+        7a2/7bCA
+      path_sha256: 1c771f74f3ccaba470e7d9d7dd2908e68ee1197b1278f0c4291e474d1791cdc4
+      size: 0
+    - path: !binary |-
+        7a2/7b+/
+      path_sha256: 2e5112e56337531dbf3aa1d084c56a730f88e5ec91acbb2cc391b052868ef247
+      size: 0
+    - path: !binary |-
+        7a6A7bCA
+      path_sha256: eed52a834773ec2fce55a9d2d3fa281426d7e576af02e53ef5aa061688b9bb1b
+      size: 0
+    - path: !binary |-
+        7a6A7b+/
+      path_sha256: a30eef1d4e99a897f956374b87869704be0d80f44d04bc9702c95108cfcffef2
+      size: 0
+    - path: !binary |-
+        7a+/7bCA
+      path_sha256: 3511ae758712d2e7ecd772739f46b804f037ee250dabfc877089d93bda9faea9
+      size: 0
+    - path: !binary |-
+        7a+/7b+/
+      path_sha256: dbccb3bf84a789cf27c38334157b34ec88586ceecde9c80a42ede5b7130cb3c0
+      size: 0
+    - path: !binary |-
+        77++
+      path_sha256: 4cfe925ffc429b7d7626a25a3d60a26592f6c7c352d4068311080abc58502d76
+      size: 0
+    - path: !binary |-
+        77+/
+      path_sha256: 2c34e62119d9c5fc3aa11640bd7945d6bf309acc6e99d8054f54ae5110e343f6
+      size: 0
+    - path: !binary |-
+        77eQ77eR77eS77eT77eU77eV77eW77eX77eY77eZ77ea77eb77ec77ed77ee77ef77eg77eh77ei77ej77ek77el77em77en77eo77ep77eq77er77es77et77eu77evInw=
+      path_sha256: 7cdf843611bf12132dc7db74a8f1bbdad48125b4c4b2747a4f0bcbcae2b0ef69
+      size: 0
+    - path: !binary |-
+        8J+/vvCfv7/wr7++8K+/v/C/v77wv7+/8Y+/vvGPv7/xn7++8Z+/v/Gvv77xr7+/8b+/vvG/v7/yj7++8o+/vw==
+      path_sha256: 6a29a70f689189576e9bd33a76a956318412c43c92c819911c738c703ef74c06
+      size: 0

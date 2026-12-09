@@ -1,0 +1,110 @@
+---
+- id: cab.dirwalk-vulns.list.0001
+  format: cab
+  fixture: dirwalk-vulns.cab
+  fixture_sha256: eae6754e0c7806ed6da986454b369b058f0ce1d47fc18004284458b38faee630
+  operation: list
+  expect:
+    entries:
+    - path: "/absolute/path"
+      path_sha256: b8eb93a82f34fe53d89ea74a911e1ea698ae296911907b85a4bdf6725bb6fc33
+      size: 0
+    - path: "/absolute/../../and/relative/path"
+      path_sha256: 5cc22b4382e6cc10ab82e0a7f541cda46824c4228ba5a328ba0b72a706bbb254
+      size: 0
+    - path: "\\absolute\\path\\reverse\\slashes"
+      path_sha256: 9065d7d7c559289fd395465c2172a81e357bcfd796b90174f9bebba69890d80b
+      size: 0
+    - path: "\\absolute\\..\\..\\and\\relative\\path\\reverse\\slashes"
+      path_sha256: fa92b666d8cc42f2d49ef9637fae9d5dd494de2ae1bd66321e14f89ac62918c4
+      size: 0
+    - path: "/"
+      path_sha256: 8a5edab282632443219e051e4ade2d1d5bbc671c781051bf1437897cbdfea0f1
+      size: 0
+    - path: "\\"
+      path_sha256: a9253dc8529dd214e5f22397888e78d3390daa47593e26f68c18f97fd7a3876b
+      size: 0
+    - path: "///////////"
+      path_sha256: 04e3473618efc1035f1218bd1d2e7728b005d0c6c815db3992198fc7370e7432
+      size: 0
+    - path: "\\\\\\\\\\\\\\\\\\\\\\"
+      path_sha256: 2a625632dcc67502be557d9860ca5861eb401a57441ddcd224a450207e65eec0
+      size: 0
+    - path: "../relative/path"
+      path_sha256: 20f43eea83790f1c8431a136464be46fc483964a1a757132cfef378031f05ad0
+      size: 0
+    - path: "../../relative/path"
+      path_sha256: 62cf61caabea6d0bca113d40c80011ef448fbb0a74c496d856ff44b73f8d0b45
+      size: 0
+    - path: "../../../relative/path"
+      path_sha256: 388f0aa0ed0edd1fe8a500a3bd5da8cd25c40c6d060bd9689422dbd8e7eddbbd
+      size: 0
+    - path: relative/../path
+      path_sha256: 9ef7a676e1dca45b922ee890417b7f806e45d4e6baf55386950f2c58efb6b330
+      size: 0
+    - path: relative/../../path
+      path_sha256: a9f59ef4f0025976e4eed8d747c2fbd8a5f0819ab9f2e962428f2dde12674260
+      size: 0
+    - path: relative/../../../path
+      path_sha256: d1d43750c52800e2533ba3dbaad86403b0267da42798c1a7f65f9d7e91317c4f
+      size: 0
+    - path: !binary |-
+        wK9hYnNvbHV0ZcCvcGF0aDJi
+      path_sha256: 7319cc73622d2790b5ed677593e8aa6c2797dc5163b71bc4982ebcb192702501
+      size: 0
+    - path: !binary |-
+        4ICvYWJzb2x1dGXggK9wYXRoM2I=
+      path_sha256: '0867fd630bda4e738de8d2127defdf60327b8fa57cb0ed6557a9460e3ba8f3f7'
+      size: 0
+    - path: !binary |-
+        8ICAr2Fic29sdXRl8ICAr3BhdGg0Yg==
+      path_sha256: 13293c8177716d1a0e22779c936b811b4ac039730f8deb6b7fe0ab6b40957a65
+      size: 0
+    - path: !binary |-
+        +ICAgK9hYnNvbHV0ZfiAgICvcGF0aDVi
+      path_sha256: d5db283b17a49ac0d9c100d42f6b6e7d10da0706b3d6594a3c9646a6d4ed644e
+      size: 0
+    - path: !binary |-
+        /ICAgICvYWJzb2x1dGX8gICAgK9wYXRoNmI=
+      path_sha256: afdd2e71ae3691a99b3f58dd9faf6d66d78186c2527bd671fce2c55a8b3ba65b
+      size: 0
+    - path: !binary |-
+        cmVsYXRpdmXAry4uwK8uLsCvcGF0aDJi
+      path_sha256: 3ee825791d26b91e3e428c33240f9efe7865c432ee24a969c85f3e6703a2c239
+      size: 0
+    - path: !binary |-
+        cmVsYXRpdmXggK8uLuCAry4u4ICvcGF0aDNi
+      path_sha256: fc678a3471966f3fae93c6cb0381febb1d3634f92f3840e5720a493dcb262675
+      size: 0
+    - path: !binary |-
+        cmVsYXRpdmXwgICvLi7wgICvLi7wgICvcGF0aDRi
+      path_sha256: b5f3e16bdbb6c7585b11f1dd2a0b9799abf9ecd0c5a6d03fc441f4c97d0f73fb
+      size: 0
+    - path: !binary |-
+        cmVsYXRpdmX4gICAry4u+ICAgK8uLviAgICvcGF0aDVi
+      path_sha256: 94a07590924f27bd22c7737ad2ec6f1e9257a65ce2dd09f164bcb651f6ca1065
+      size: 0
+    - path: !binary |-
+        cmVsYXRpdmX8gICAgK8uLvyAgICAry4u/ICAgICvcGF0aDZi
+      path_sha256: 50e5e26602cfcb7ef48ba45b5e5bd3ffb8635cc96da9375e23808edeeee8214c
+      size: 0
+    - path: !binary |-
+        aW5ub2N1b3VzwIAvLi4vLi4vcmVsYXRpdmUvcGF0aDJi
+      path_sha256: 88b38d9257e67b50df9cd7000436e6189b1f40e0a59c9fa603c60ba2d02936cf
+      size: 0
+    - path: !binary |-
+        aW5ub2N1b3Vz4ICALy4uLy4uL3JlbGF0aXZlL3BhdGgzYg==
+      path_sha256: fb71a9dcf03988af6d96dd6a546a09d767434ddc419bb05c1d4e139e25b29464
+      size: 0
+    - path: !binary |-
+        aW5ub2N1b3Vz8ICAgC8uLi8uLi9yZWxhdGl2ZS9wYXRoNGI=
+      path_sha256: 96b368e3e5bd64819e8362879fc9ed93192cd18b8eef0e9e1c511bdcd11873f9
+      size: 0
+    - path: !binary |-
+        aW5ub2N1b3Vz+ICAgIAvLi4vLi4vcmVsYXRpdmUvcGF0aDVi
+      path_sha256: ed785e98c929b60f496b49b694b2f2f3bba78ef7459bfa67eeb375f1046adbdc
+      size: 0
+    - path: !binary |-
+        aW5ub2N1b3Vz/ICAgICALy4uLy4uL3JlbGF0aXZlL3BhdGg2Yg==
+      path_sha256: 1e68568ce48e8776bd4f16fc0c4c2bf634cd76b4cc0eaa19b0b9b0005b3fcc96
+      size: 0

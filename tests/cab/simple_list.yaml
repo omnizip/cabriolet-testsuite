@@ -1,0 +1,14 @@
+---
+- id: cab.simple.list.0001
+  format: cab
+  fixture: simple.cab
+  fixture_sha256: 590791307b407a6ec6d885542952b7eb6575defde68e06d25bac4f41a9b634fd
+  operation: list
+  expect:
+    entries:
+    - path: hello.c
+      path_sha256: 0bbfa6c3bc234a70aae1e4474360ed4626f836d872b1b36b32ce20efbd801383
+      size: 77
+    - path: welcome.c
+      path_sha256: 989d07e59da0603381ef25548896023c037cea73615255f87b44368159992217
+      size: 74

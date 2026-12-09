@@ -1,0 +1,16 @@
+---
+- id: cab.case-ascii.extract.0001
+  format: cab
+  fixture: case-ascii.cab
+  fixture_sha256: 229d7bde6ee3cb8467d1cdd13f3bd0ed28d8cf1cec85b51da15cd0ca4a5cee5c
+  operation: extract
+  expect:
+    files:
+    - path: ascii\lower\abcdefghijklmnopqrstuvwxyz
+      path_sha256: e7fe79df752fbb6efceb04b83ad0e1d5726a32c660916fc9a3892eadf5369924
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: ascii\upper\ABCDEFGHIJKLMNOPQRSTUVWXYZ
+      path_sha256: 2b23c81b1233a88cd28866c2376dcf4357d42c5f9dcb3472d401ad5e835b444c
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855

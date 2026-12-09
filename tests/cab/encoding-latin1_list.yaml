@@ -1,0 +1,20 @@
+---
+- id: cab.encoding-latin1.list.0001
+  format: cab
+  fixture: encoding-latin1.cab
+  fixture_sha256: 1fe684f2f1f89b3daba923973dd194e481ca537df7bf7b1fc5954f8806dcf8f1
+  operation: list
+  expect:
+    entries:
+    - path: !binary |-
+        oKGio6SlpqeoqaqrrK2ur7CxsrO0tba3uLm6u7y9vr8=
+      path_sha256: 00e988677eecf94c0bb9233371c7c0d6f4db8ebdcdecb7c5ebaa666f17249227
+      size: 0
+    - path: !binary |-
+        wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t8=
+      path_sha256: ec071e0a0136c837c051cee6a7713edbaea6936712d1a3ca37e84fee3226e61d
+      size: 0
+    - path: !binary |-
+        4OHi4+Tl5ufo6err7O3u7/Dx8vP09fb3+Pn6+/z9/v8=
+      path_sha256: 9432c1a7d343fcfacb164bdc44ff71c1281c004886b1c428419088d06cd3561a
+      size: 0

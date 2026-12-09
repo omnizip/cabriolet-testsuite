@@ -1,0 +1,8 @@
+= CAB fixture corpus
+
+Byte-identical copies of the cabriolet reference implementation's
+`spec/fixtures/cabextract/*.cab` corpus (originally from the cabextract
+test suite). `search.cab` is the deliberately-invalid fixture (negative
+case: `invalid_signature`); `split-1..5.cab` are a multi-part cabinet set
+(list cases only — set extraction follows the next-cabinet chain and is
+tracked as debt in `coverage-matrix.json`).

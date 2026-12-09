@@ -1,0 +1,8 @@
+---
+- id: cab.search.list.0001
+  format: cab
+  fixture: search.cab
+  fixture_sha256: aa4a34924fbe48aa9bff08edc32f7742b9dad0e4cda51fdbd345fba1de2b7467
+  operation: list
+  expect:
+    error: invalid_signature

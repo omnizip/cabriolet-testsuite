@@ -1,0 +1,117 @@
+[
+  {
+    "fixture": "case-ascii.cab",
+    "operation": "extract",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "case-ascii.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "case-utf8.cab",
+    "operation": "extract",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "case-utf8.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "dir.cab",
+    "operation": "extract",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "dir.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "dirwalk-vulns.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "encoding-koi8.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "encoding-latin1.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "encoding-sjis.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "large-files-cab.cab",
+    "operation": "extract",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "large-files-cab.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "mixed.cab",
+    "operation": "extract",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "mixed.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "search.cab",
+    "operation": "list",
+    "expect": "negative:invalid_signature"
+  },
+  {
+    "fixture": "simple.cab",
+    "operation": "extract",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "simple.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "split-1.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "split-2.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "split-3.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "split-4.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "split-5.cab",
+    "operation": "list",
+    "expect": "canonical"
+  },
+  {
+    "fixture": "utf8-stresstest.cab",
+    "operation": "list",
+    "expect": "canonical"
+  }
+]

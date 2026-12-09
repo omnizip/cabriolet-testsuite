@@ -1,0 +1,32 @@
+---
+- id: cab.case-utf8.extract.0001
+  format: cab
+  fixture: case-utf8.cab
+  fixture_sha256: a8c2571bf2c5d8e96236cf1d00c36a8715dae935ac9b470d3925b380fa2b3017
+  operation: extract
+  expect:
+    files:
+    - path: cyrillic\lower\абвгдежзийклмнопрстуфхцчшщъыьэюя
+      path_sha256: 67266ff024a2355e9b0639b2d5e955e841c238989a46b6b28678f0aae87adc8a
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: cyrillic\upper\АБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ
+      path_sha256: 1493f757f45779b711f91275ad164f92afc54551cc601ef8215f6ded179ff6a9
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: greek\lower\αβγδεζηθικλμνξοπρςστυφχψ
+      path_sha256: a45f649fedb6f7aff7b7571f67666daa3c021a83ef3c2c21d081b1f8e1219b3b
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: greek\upper\ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ
+      path_sha256: 26defe6554f9cdf572a8f4fcd26f2776fd245ee264200cba0002b99f32bc581a
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: latin1\lower\àáâãäåæçèéêëìíîïðñòóôõöøùúûüýþ
+      path_sha256: c6ff5a966610a40f5a1005a57c18146a3f9348d0863c518cf7fad3916c99d325
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: latin1\upper\ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞ
+      path_sha256: 4d34b5aeb7f2415fb1aa0998f8726ee13c4ffe35c08f443ac81293061a4f093b
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855

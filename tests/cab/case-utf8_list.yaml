@@ -1,0 +1,32 @@
+---
+- id: cab.case-utf8.list.0001
+  format: cab
+  fixture: case-utf8.cab
+  fixture_sha256: a8c2571bf2c5d8e96236cf1d00c36a8715dae935ac9b470d3925b380fa2b3017
+  operation: list
+  expect:
+    entries:
+    - path: !binary |-
+        bGF0aW4xXHVwcGVyXMOAw4HDgsODw4TDhcOGw4fDiMOJw4rDi8OMw43DjsOPw5DDkcOSw5PDlMOVw5bDmMOZw5rDm8Ocw53Dng==
+      path_sha256: 4d34b5aeb7f2415fb1aa0998f8726ee13c4ffe35c08f443ac81293061a4f093b
+      size: 0
+    - path: !binary |-
+        bGF0aW4xXGxvd2VyXMOgw6HDosOjw6TDpcOmw6fDqMOpw6rDq8Osw63DrsOvw7DDscOyw7PDtMO1w7bDuMO5w7rDu8O8w73Dvg==
+      path_sha256: c6ff5a966610a40f5a1005a57c18146a3f9348d0863c518cf7fad3916c99d325
+      size: 0
+    - path: !binary |-
+        Z3JlZWtcdXBwZXJczpHOks6TzpTOlc6WzpfOmM6ZzprOm86czp3Ons6fzqDOoc6jzqTOpc6mzqfOqM6p
+      path_sha256: 26defe6554f9cdf572a8f4fcd26f2776fd245ee264200cba0002b99f32bc581a
+      size: 0
+    - path: !binary |-
+        Z3JlZWtcbG93ZXJczrHOss6zzrTOtc62zrfOuM65zrrOu868zr3Ovs6/z4DPgc+Cz4PPhM+Fz4bPh8+I
+      path_sha256: a45f649fedb6f7aff7b7571f67666daa3c021a83ef3c2c21d081b1f8e1219b3b
+      size: 0
+    - path: !binary |-
+        Y3lyaWxsaWNcdXBwZXJc0JDQkdCS0JPQlNCV0JbQl9CY0JnQmtCb0JzQndCe0J/QoNCh0KLQo9Ck0KXQptCn0KjQqdCq0KvQrNCt0K7Qrw==
+      path_sha256: 1493f757f45779b711f91275ad164f92afc54551cc601ef8215f6ded179ff6a9
+      size: 0
+    - path: !binary |-
+        Y3lyaWxsaWNcbG93ZXJc0LDQsdCy0LPQtNC10LbQt9C40LnQutC70LzQvdC+0L/RgNGB0YLRg9GE0YXRhtGH0YjRidGK0YvRjNGN0Y7Rjw==
+      path_sha256: 67266ff024a2355e9b0639b2d5e955e841c238989a46b6b28678f0aae87adc8a
+      size: 0

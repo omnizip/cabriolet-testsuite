@@ -1,0 +1,14 @@
+---
+- id: cab.dir.list.0001
+  format: cab
+  fixture: dir.cab
+  fixture_sha256: f0ad92527041c0bc4c1818aff7c703420f27fe22738e951965749486aa0e0a71
+  operation: list
+  expect:
+    entries:
+    - path: plain.c
+      path_sha256: b904126744fa30b264a7b033c8238d36f08fb130cf06a344e36f8e7fb697fade
+      size: 77
+    - path: 1\2\3\4.c
+      path_sha256: e5fa13ea3e9a3fc891e28ddc52e772b18928b1d9384aa3c96043324613ce0ccb
+      size: 74
